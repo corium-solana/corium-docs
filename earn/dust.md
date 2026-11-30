@@ -8,7 +8,7 @@
 - **DUST** comes from finishing curves, buying stretches, launching coins that take off, winning requests, funding bounties, trading, your crew, and **for free**: the welcome bonus, quests and today's star.
 - **SPARK** comes from SOL you put into Corium and still hold 10 minutes later. More in a final stretch, most for finishing a curve. Once earned, it's never taken back.
 - **Payday, every Monday** (weeks run Monday to Monday, UTC): the **community pool** goes to the top 20 accounts with 1,000+ DUST that week, by their DUST; the **hunters’ pool** to everyone with 5+ SPARK, by their SPARK; the **draws** to ten winners by ticket.
-- **The pools grow with Corium’s fees:** the community pool is 10% of them and the hunters’ pool 25%, each never less than **1.5 SOL**, and the draws add 30% of the hunters’ pool on top.
+- **The pools grow with Corium’s fees:** the community pool is **10%** of them and the hunters’ pool **25%**, and the draws add 30% of the hunters’ pool on top. There is no minimum: a quiet week pays little, a busy one pays more.
 - **Lifetime DUST** sets your **rank**, from Drifter to Singularity. Rank opens more on the [Feed](/guide/posting#what-your-rank-opens) and on your [profile](/guide/profiles#looks).
 </div>
 
@@ -20,11 +20,11 @@ The **Payday** card on Earn says what this week pays in all and when, and each p
 
 | Pool | Who shares it | How it's split | Size |
 |---|---|---|---|
-| **Community** | The top 20 accounts with at least 1,000 DUST that week, 500 of it earned | By DUST, nobody over 30% | 10% of Corium’s fees, at least 1.5 SOL |
-| **Hunters** | Everyone with at least 5 SPARK that week (up to 50 accounts) | By SPARK, weighted by your Hunter level, no cap | 25% of Corium’s fees, at least 1.5 SOL |
+| **Community** | The top 20 accounts with at least 1,000 DUST that week, 500 of it earned | By DUST, nobody over 30% | 10% of Corium’s fees |
+| **Hunters** | Everyone with at least 5 SPARK that week (up to 50 accounts) | By SPARK, weighted by your Hunter level, no cap | 25% of Corium’s fees |
 | **Draws** | Ten accounts drawn by ticket | An equal prize each | 30% of the hunters’ pool, on top of it |
 
-The same account can be paid from all three. Everything lands in one payout, in SOL, to your main wallet, shortly after the week closes. With the floors alone, a week pays 1.5 + 1.5 + 0.45 = **3.45 SOL** (the draws once anyone holds a ticket).
+The same account can be paid from all three. Everything lands in one payout, in SOL, to your main wallet, shortly after the week closes. The draws are paid once anyone holds a ticket.
 
 **Corium’s fees** are its share of every Corium coin’s curve fees, the fees its locked pool positions earned, and Corium Trade’s 0.25%, that week. When Corium coins trade more, the pools grow: the card shows the next volume goal and what the pool becomes when it's reached.
 
@@ -94,7 +94,7 @@ Your **lifetime SPARK** sets your Hunter level, separate from your rank. A highe
 
 <ol class="steps">
   <li><b>The week closes</b> at Monday 00:00 UTC and its boards are frozen as they stand.</li>
-  <li><b>The pools are set</b> from that week’s fees, or their floors if those are more.</li>
+  <li><b>The pools are set</b> from that week’s fees.</li>
   <li><b>Each pool is split:</b> the community pool among the top 20 qualifying accounts by DUST, nobody over 30% (an equal share when three or fewer qualify); the hunters’ pool among everyone with 5+ SPARK by weighted SPARK, with no cap; the draws among ten different accounts, each drawn by its share of the tickets, from a Solana blockhash kept with the week. Every pool is always paid in full.</li>
   <li><b>SOL is sent to each account’s main wallet</b> from Corium’s treasury, shortly after the week closes.</li>
 </ol>

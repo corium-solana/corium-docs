@@ -90,7 +90,7 @@ A pump.fun finishing buy goes through pump.fun’s own program at pump.fun’s p
 
 | | |
 |---|---|
-| Weekly pools | The community pool, 10% of Corium’s fees each week (its curve fees, locked-pool fees and Corium Trade fees), never under 1.5 SOL; the hunters’ pool, 25%, never under 1.5 SOL; and weekly draws worth 30% of the hunters’ pool on top. [DUST & SPARK →](/rules/dust) |
+| Weekly pools | The community pool, 10% of Corium’s fees each week (its curve fees, locked-pool fees and Corium Trade fees); the hunters’ pool, 25%; and weekly draws worth 30% of the hunters’ pool on top. [DUST & SPARK →](/rules/dust) |
 | Request sponsors | 50% of Corium’s fees on a request’s winning coin: curve fees from when the request opened until graduation, and locked-pool fees for 30 days after. [Requests →](/earn/requests) |
 
 Both are paid in SOL from the treasury.

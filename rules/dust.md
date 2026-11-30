@@ -71,15 +71,15 @@ Badges never touch DUST or SPARK themselves, and an account that farms or abuses
 
 ## The pools
 
-Three pools a week, each the larger of a floor and a share of Corium’s fees:
+Three pools a week, each a share of Corium’s fees:
 
 ```
-community pool  = max(1.5 SOL, 10% × Corium’s fees that week)
-hunters’ pool   = max(1.5 SOL, 25% × Corium’s fees that week)
+community pool  = 10% × Corium’s fees that week
+hunters’ pool   = 25% × Corium’s fees that week
 weekly draws    = 30% × the hunters’ pool, on top of it
 ```
 
-**Corium’s fees** are its share of the curve trading fees on every Corium coin (the treasury’s half; the other half goes to each coin’s bounty), plus the fees its locked pool positions earned, plus Corium Trade’s 0.25% on every swap, that week. The floors are paid from the treasury when fees don’t cover them. All three pools land in one payout, to the same wallet. The shares are set per season and said here when they change.
+**Corium’s fees** are its share of the curve trading fees on every Corium coin (the treasury’s half; the other half goes to each coin’s bounty), plus the fees its locked pool positions earned, plus Corium Trade’s 0.25% on every swap, that week. There is no minimum. Seasons 1 and 2 had one, paid from the treasury when fees didn’t cover it; it ended with season 3, on **30 November 2026**. All three pools land in one payout, to the same wallet. The shares are set per season and said here when they change.
 
 ## The split
 
@@ -110,11 +110,11 @@ Corium’s own share of a curve trade is about **0.25%** of the volume (the coin
 
 | Week’s volume on Corium | Corium’s fees | Community pool | Hunters’ pool | Draws |
 |---|---|---|---|---|
-| 2,000 SOL | 5 SOL | 1.5 (floor) | 1.5 (floor) | 0.45 |
+| 2,000 SOL | 5 SOL | 0.5 | 1.25 | 0.4 |
 | 10,000 SOL | 25 SOL | 2.5 | 6.25 | 1.9 |
 | 40,000 SOL | 100 SOL | 10 | 25 | 7.5 |
 
-So over **40% of what Corium earns** goes back to its users every week once fees pass the floors, and more than that while they don't.
+So over **40% of what Corium earns** goes back to its users every week.
 
 ### Farming doesn’t pay
 

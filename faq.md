@@ -114,7 +114,7 @@ Points for what grows Corium: finishing curves, launching coins that take off, w
 SOL you put into Corium and still hold 10 minutes later, 100 SPARK per SOL, more in a final stretch and most for finishing a curve. It splits the hunters' pool, and once granted it's never taken back. [SPARK →](/earn/dust#spark)
 
 ### How big are the weekly pools?
-The community pool is 10% of Corium's fees that week and the hunters' pool 25%, each never less than 1.5 SOL; the draws add 30% of the hunters' pool on top. [Payday →](/earn/dust#payday)
+The community pool is 10% of Corium's fees that week and the hunters' pool 25%, with no minimum; the draws add 30% of the hunters' pool on top. [Payday →](/earn/dust#payday)
 
 ### What's the difference between rank and Hunter level?
 Your rank is your lifetime DUST, from Drifter to Singularity: it opens things on the Feed and your profile. Your Hunter level is your lifetime SPARK, from Scout to Starbreaker: it weighs your SPARK in the hunters' pool.

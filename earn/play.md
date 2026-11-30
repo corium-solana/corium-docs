@@ -85,7 +85,7 @@ With a [Genesis token](/rules/dust#earning-dust), the two weights multiply, up t
 
 ## Weekly draws
 
-**On top of the hunters’ pool, 30% more** is paid as **ten prizes** every week, drawn by tickets. With the hunters’ pool at its 1.5 SOL floor, that is 0.45 SOL in draws, and the hunters still split all 1.5 SOL.
+**On top of the hunters’ pool, 30% more** is paid as **ten prizes** every week, drawn by tickets. With the hunters’ pool at 1 SOL, that is 0.3 SOL in draws, and the hunters still split the whole 1 SOL.
 
 - One ticket for every coin you buy **0.05 SOL or more** of in a day and still hold that day: a Corium coin, or a pump.fun stretch bought on Corium. Up to **ten a day**.
 - Buying and selling back the same day is no ticket.
