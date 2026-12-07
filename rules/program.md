@@ -20,7 +20,7 @@ Don't trust an address for the Corium launchpad from anywhere else. Your wallet 
 | Crank (posts payouts) | `DU3PVbRgL4G9rdFnJ5guRC5rt26JCEEckGJmMKGdc1JG` |
 | Graduates at | 85 SOL |
 
-The program is **verified**: OtterSec rebuilt it from its public source, [github.com/corium-solana/corium-launch](https://github.com/corium-solana/corium-launch), and the result matches the on-chain program byte for byte ([verification](https://verify.osec.io/status/NovanpiewpH4zvYgtzAQN2zWQ94KcKWrHCTswWdZ1Y1)). Its security contact is embedded in the program (security.txt) and at [corium.so/security.txt](https://corium.so/security.txt). No single key can upgrade it or change its admin settings: both need the Squads multisig.
+The program is **verified**: OtterSec rebuilt it from its public source, [github.com/corium-solana/corium-launch](https://github.com/corium-solana/corium-launch), and the result matches the on-chain program byte for byte ([verification](https://verify.osec.io/status/NovanpiewpH4zvYgtzAQN2zWQ94KcKWrHCTswWdZ1Y1)). Its security contact is embedded in the program (security.txt) and at [corium.so/security.txt](https://corium.so/security.txt). It hasn't had an external audit. No single key can upgrade it or change its admin settings: both need the Squads multisig.
 
 ### Devnet (testing)
 
@@ -89,7 +89,7 @@ All addresses are PDAs of the Corium program:
 
 Sponsored bounties, requests and the stretch ledger are instructions in the same program, with their own accounts: `PotConfig`, `Pot`, `Contribution`, `Entry`, `PotClaim`, `Stretch` and `Credit`. Each pot’s SOL sits in the pot’s own token account, never in the vault above, so pots can’t reach supernova escrows or the treasury. The full list of accounts and instructions is on [Bounties & requests: the rules](/rules/pots#accounts-and-instructions).
 
-The pump.fun program, read (never called) by the stretch ledger and by `mark_winner` for pump.fun bounties: `6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P`.
+For bounties on coins from another launchpad, the stretch ledger and `mark_winner` read that launchpad's bonding-curve program, and never call it: `6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P`.
 
 ## Verifying a payout
 

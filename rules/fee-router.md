@@ -4,7 +4,7 @@ Corium's share of every coin's fees never passes through a wallet that anyone co
 
 ## How it works
 
-On Meteora's bonding-curve program, every Corium coin shares one **config**. That config names who may claim the partner (Corium) share of trading fees: the **fee claimer**. For Corium, the fee claimer is not a wallet but the program's **vault**, an address only the Corium program can sign for.
+On Meteora's bonding-curve program, every Corium coin is on one of Corium's **configs**: one for every coin launched since the stepped pool fee, and the first one, kept for older coins. A config names who may claim the partner (Corium) share of trading fees: the **fee claimer**. For Corium, the fee claimer is not a wallet but the program's **vault**, an address only the Corium program can sign for.
 
 So the only way to get Corium's fees out of a pool is to ask the Corium program, and the program always does the same thing:
 
@@ -13,7 +13,7 @@ So the only way to get Corium's fees out of a pool is to ask the Corium program,
 3. It puts **50% into that coin's escrow**, held in the vault and recorded per coin.
 4. It sends **50% to the treasury**.
 
-All in one transaction. The 50% is set once per config when the config is registered (its **route**), and there is no instruction that changes it.
+All in one transaction. The 50% is set once per config when the config is registered (its **route**), and there is no instruction that changes it. Once a coin's bounty has been posted or released, any fees still claimed from its pool go to the treasury in full: its bounty is settled by then.
 
 ## Who can do what
 
@@ -33,7 +33,7 @@ All in one transaction. The 50% is set once per config when the config is regist
 
 What the program guarantees, whoever runs the crank:
 
-- Corium's fee share is always split 50/50, and the bounty half is escrowed per coin.
+- Corium's fee share is split 50/50 until the coin's bounty is posted or released, and the bounty half is escrowed per coin.
 - A bounty can only be paid after the coin has actually graduated, only once, and only for exactly what its escrow holds.
 - Unclaimed bounty and unpaid escrow can only go to the treasury, and only after 30 days.
 - LP fees and surplus can only go to the treasury.
@@ -44,7 +44,7 @@ The program's **admin** (a Squads multisig, which is also its upgrade authority)
 
 ## Verify it yourself
 
-- Look up the Corium config on Meteora's DBC program and check its fee claimer is the Corium vault.
+- Look up Corium's configs on Meteora's DBC program and check that each one's fee claimer is the Corium vault.
 - Read a coin's escrow account (`["bounty", pool]` under the Corium program) and compare it to the bounty shown on its page.
 - Every `claim_fees` emits a `FeesClaimed` event with the amount, the escrow share and the treasury share.
 

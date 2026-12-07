@@ -5,7 +5,7 @@ export default defineConfig({
   lang: 'en-US',
   title: 'Corium Docs',
   description:
-    'Corium is social trading on Solana: one feed of every coin, trader and move, trading from any post, Corium Trade for every Solana token and tokenized stocks, a wallet built in, launching your own coin, and DUST paid out in SOL every week.',
+    'Corium · Trade Beyond. Global markets, crypto and internet trends in one app on Solana: tokenized stocks and every Solana token on live charts, your P&L, wallets built in with a private balance, launching your own coin, and rewards paid in SOL every week.',
   cleanUrls: true,
   // Corium Game's pages stay in game/ but are not published for now.
   srcExclude: ['game/**'],
@@ -20,10 +20,10 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#000000' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Corium Docs' }],
-    ['meta', { property: 'og:image', content: 'https://docs.corium.so/og-v2.jpg' }],
+    ['meta', { property: 'og:image', content: 'https://docs.corium.so/og-trade-beyond.jpg' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
-    ['meta', { name: 'twitter:image', content: 'https://docs.corium.so/og-v2.jpg' }],
+    ['meta', { name: 'twitter:image', content: 'https://docs.corium.so/og-trade-beyond.jpg' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:site', content: '@corium_so' }],
   ],
@@ -33,9 +33,10 @@ export default defineConfig({
     siteTitle: 'CORIUM',
 
     nav: [
-      { text: 'Guide', link: '/guide/what-is-corium', activeMatch: '/guide/' },
-      { text: 'Feed', link: '/guide/feed', activeMatch: '/guide/(feed|posting|profiles)' },
-      { text: 'Earn', link: '/earn/', activeMatch: '/earn/' },
+      { text: 'Guide', link: '/guide/what-is-corium', activeMatch: '^/guide/(?!trading|screen|portfolio|feed|posting|social)' },
+      { text: 'Trade', link: '/guide/trading', activeMatch: '/guide/(trading|screen|portfolio)' },
+      { text: 'Feed', link: '/guide/feed', activeMatch: '/guide/(feed|posting|social)' },
+      { text: 'Rewards', link: '/earn/', activeMatch: '/earn/' },
       { text: 'Rules', link: '/rules/', activeMatch: '/rules/' },
       { text: 'FAQ', link: '/faq' },
       { text: 'Open app', link: 'https://corium.so' },
@@ -52,7 +53,22 @@ export default defineConfig({
           ],
         },
         {
-          text: 'Social',
+          text: 'Trade',
+          items: [
+            { text: 'Trading', link: '/guide/trading' },
+            { text: 'The safety screen', link: '/guide/screen' },
+            { text: 'Portfolio & P&L', link: '/guide/portfolio' },
+          ],
+        },
+        {
+          text: 'Wallet & privacy',
+          items: [
+            { text: 'Wallets', link: '/guide/wallet' },
+            { text: 'Privacy', link: '/guide/privacy' },
+          ],
+        },
+        {
+          text: 'Feed',
           items: [
             { text: 'The Feed', link: '/guide/feed' },
             { text: 'Posting & calls', link: '/guide/posting' },
@@ -61,17 +77,15 @@ export default defineConfig({
           ],
         },
         {
-          text: 'Trade & launch',
+          text: 'Launch',
           items: [
-            { text: 'Trading', link: '/guide/trading' },
-            { text: 'The screen', link: '/guide/screen' },
-            { text: 'Wallets', link: '/guide/wallet' },
             { text: 'Launching a coin', link: '/guide/launching' },
             { text: 'Stars', link: '/guide/stars' },
+            { text: 'Finish links & Blinks', link: '/guide/finish-links' },
           ],
         },
         {
-          text: 'Earn',
+          text: 'Rewards',
           items: [
             { text: 'Ways to earn', link: '/earn/' },
             { text: 'DUST & weekly payouts', link: '/earn/dust' },
@@ -87,7 +101,6 @@ export default defineConfig({
           text: 'Your account',
           items: [
             { text: 'Account, wallets & track record', link: '/guide/account' },
-            { text: 'Finish links & Blinks', link: '/guide/finish-links' },
             { text: 'Telegram', link: '/guide/telegram' },
           ],
         },

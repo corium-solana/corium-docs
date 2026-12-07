@@ -4,18 +4,30 @@
 
 <figure class="pic phone"><img src="/shots/feed.webp" alt="The Feed on a phone" /><figcaption>The Feed on a phone. Example posts.</figcaption></figure>
 
+Signed in, [corium.so](https://corium.so) opens on the Feed, under the star of a coin worth a look right now: the one closest to supernova, the biggest supernova bounty, or the most traded on Corium in the last 24 hours. Under the star, read what people post about its coin, or post about it yourself.
+
 ## The tabs
 
 | Tab | Shows |
 |---|---|
 | **For you** | Everything recent, ranked for you: posts, calls, coin chat, and what happens on Corium. Works signed out too. |
 | **Following** | The people you follow: their posts, what they reposted, and their moves (trades, launches, bounties), newest first. Needs a sign-in and at least one follow. |
-| **Coins** | Corium's own coins: Trending, Final stretch, About to graduate, New, Supernovas, Collapsed. |
-| **Trade** | Every other Solana token, from [Corium Trade](/guide/trading#corium-trade-any-solana-token): Pulse, Trending, Stocks, Big coins and your Watchlist. |
 
-Every tab scrolls on for as long as there is anything older. When something new arrives, a pill at the top says so; tap it to see it.
+Corium's own coins and every other Solana token, stocks included, are on **Trade**. [Trading →](/guide/trading)
 
-Beside the timeline on a wide screen: your watchlist or what trades now, the coins closest to supernova, the markets, the best callers, the coins talked about today, people to follow, and the coins that just went supernova. Across the top, the **final stretch strip** shows the coins in their last 10% right now that are worth a look: Corium's own, any with a bounty on it, and others only when their trading reads as organic and the [screen](/guide/screen) doesn't rate them red. Closest to supernova first.
+Every tab scrolls on for as long as there is anything older. When something new arrives, a pill at the top says so (**↑ 3 new posts**); tap it to see them. Tap the tab you're on to start it fresh from the top.
+
+Among the posts on For you: the coins **Fresh on Corium**, the coins in their **final stretch** right now, this week's hunters, the **live pots** (bounties and requests) and Corium Trade's markets.
+
+The final stretch row shows the coins in their last 10% that are worth a look: Corium's own, any with a bounty on it, and others only when their trading reads as organic and the [screen](/guide/screen) doesn't rate them red.
+
+Beside the timeline on a wide screen:
+
+| Left | Right |
+|---|---|
+| Your **Watchlist** (or what's **Trending now**, until you watch something), the coins **Closest to supernova**, and the **Markets**: Stocks, Big coins, Trending | The day's quests, **Top callers · 7d**, the coins **Talked about today**, and **Who to follow** |
+
+The Feed's other pages: [**Top callers**](/guide/posting#the-callers-board), **Search posts** (words, a `$TICKER` or a coin's address), **Notifications** and **Bookmarks**.
 
 ## How For you is ranked
 
@@ -24,7 +36,7 @@ For you works like the big social apps' home timelines, with Corium's own signal
 | | What moves an item up or down |
 |---|---|
 | **What readers did** | Replies and opening a post count most, then reposts, quotes, likes and bookmarks, per view. A reply the author answers counts a lot. "Not interested" counts heavily against. A new post starts as typical until enough people have seen it. |
-| **Who wrote it** | The author's standing: followers, [rank](/earn/dust#ranks), lifetime [SPARK](/earn/dust#spark), badges, and a linked X account and wallet. A Drifter's posts sort lower; every rank above sorts higher. |
+| **Who wrote it** | The author's standing: followers, [level](/earn/dust#ranks), lifetime [SPARK](/earn/dust#spark), badges, and a linked X account and wallet. A Drifter's posts sort lower; every level above sorts higher. |
 | **You and them** | Posts by people you follow, or reposted by them, count about **double**. Coins you trade or hold count more; coins whose posts you liked count a little more. Your own posts sink (you've seen them). |
 | **How fresh** | A post loses half its weight every 6 hours; an event, a chat line or a callout every 2. Nothing older than 3 days is ranked. |
 | **Safety** | Anything about a coin the screen rates red sinks far down. |
@@ -32,15 +44,15 @@ For you works like the big social apps' home timelines, with Corium's own signal
 
 A small daily shuffle keeps two people's feeds apart and gives something new a look. Signed out, nothing is personal and everything counts the same.
 
-Rank buys reach, never permission: anyone who has done [the three steps](/guide/posting#the-three-steps) can post, and every post can be seen. Rank decides how far it travels.
+Level buys reach, never permission: anyone who has done [the three steps](/guide/posting#the-three-steps) can post, and every post can be seen. Level decides how far it travels.
 
 ### Not interested
 
-The **⋯** menu on a card hides what you don't want: this post, everything by this person, everything about this coin. Corium remembers it for your account.
+The **⋯** menu on a card hides what you don't want: **Not interested** in this post, in this person, or in this coin. On an event card, **Fewer cards like this** turns down that kind of card. Corium remembers it for your account.
 
 ## Event cards
 
-What happens on Corium is posted to the Feed as it happens, each kind as its own card. A person's doing is posted by that person (their wallet's name and picture); a coin's own moment is posted by the coin, with its picture as the avatar. Every card carries the coin, with its numbers, its chart and a buy button.
+What happens on Corium is posted to the Feed as it happens, each kind as its own card. A person's doing is posted by that person (their name and picture); a coin's own moment is posted by the coin, with its picture as the avatar. Every card carries the coin, with its numbers, its chart and a buy button.
 
 <figure class="pic narrow"><img src="/shots/card-launch.webp" alt="A launch on the Feed" /><figcaption>A launch: the new star as a poster, with its coin card and a buy.</figcaption></figure>
 
@@ -60,14 +72,18 @@ The trades of people you follow show one card each, as they happened. Everyone e
 
 Coin chat and [callouts](/guide/social#callouts) from coin pages come into For you too, marked as such.
 
+Corium's own posts on X ([@corium_so](https://x.com/corium_so)) come into the Feed as they're posted, from the **Corium** account, with their pictures and video. A post deleted on X comes down here too.
+
+A [private account](/guide/privacy#a-private-account) is left out of the Feed: its posts and its moves don't show, and it can't post while it's private.
+
 ## Buying from a post
 
-Every coin on the Feed has **Ape in**. It opens a small buy sheet over the Feed: the coin's price, its day and its market cap, your preset amounts and a box for any amount.
+Every coin on the Feed has **Ape in**. It opens a small buy sheet over the Feed: the coin's price, its day and its market cap, your preset amounts, a box for any amount, and a link to its chart.
 
 - A Corium coin still on its curve is bought on its curve. Anything else goes through [Corium Trade](/guide/trading#corium-trade-any-solana-token) on the best route, for 0.25%.
 - A coin the [screen](/guide/screen) rates red shows its red flags before you buy. You decide; nothing is blocked.
-- With **one-tap trades** on in the trade settings, a preset buys as you tap it. Through [Cori's wallet](/guide/wallet#two-taps), the first tap arms the button and a second within 3 seconds buys.
-- Nothing is sent without your wallet. Your own wallet asks you to approve it; Cori's wallet signs within your instant limits.
+- With **One-tap trades** on in the trade settings (it's on unless you turn it off), a preset buys as you tap it. With it off, a preset fills in the amount and waits for **Buy**.
+- Nothing is sent without your wallet. Your own wallet asks you to approve it; [Cori's wallet](/guide/wallet) signs within your instant limits.
 
 When the buy lands, Corium offers to **post it**. A post made then is a [call](/guide/posting#calls), scored from the price at that moment.
 
@@ -76,12 +92,13 @@ When the buy lands, Corium offers to **post it**. A post made then is a [call](/
 | | |
 |---|---|
 | **$TAG** | A coin. Tap it for its card and a buy. |
-| **@name** | A person, by their X or Discord handle or their name. Tap it for their profile. |
+| **@handle** | A person, by their Corium @handle (or their name, if they have none). Tap it for their profile. |
 | **Dev** | Posted by the coin's creator, about their own coin. |
 | **4.2× since posted** | How the call has done since it was posted, with the market cap then and now. A call at 2× or better is marked as a hit, one under half its price as a miss. |
+| **GIF** | A GIF from the composer's picker, playing on a loop. |
 | Reply, repost, like, views | As on X. A quote is a repost with your own words. **Bookmark** keeps it for you alone. |
 
-Opening a post shows it with its replies in threads. Views are counted once per reader per day.
+Under each name is the person's @handle. Opening a post shows it with its replies in threads. Views are counted once per reader per day.
 
 ## Notifications
 

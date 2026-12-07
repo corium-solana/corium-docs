@@ -1,6 +1,6 @@
 # Rules overview
 
-<p class="lede">The exact rules behind Corium: what every coin launches with, where every fee goes, how bounties and prizes are held and paid, how DUST is counted, and what the Corium program enforces on chain. The Guide and Earn pages are the short version; this is the long one.</p>
+<p class="lede">The exact rules behind Corium: what every coin launches with, where every fee goes, how bounties and prizes are held and paid, how DUST is counted, and what the Corium program enforces on chain. The Guide and Rewards pages are the short version; this is the long one.</p>
 
 ## What decides what
 
@@ -11,7 +11,8 @@
 | Where Corium’s fee share goes | The Corium program: 50% to each coin’s supernova bounty escrow, 50% to the treasury |
 | Who wins a supernova bounty | Scored off chain by public code, posted as a merkle root the program pays against |
 | Sponsored bounties and requests | The Corium program, end to end: escrow, graduation, the stretch ledger, payouts and refunds |
-| DUST, SPARK and weekly payouts | Corium’s server, from on-chain activity; paid from the treasury |
+| Trades of any other token (Corium Trade) | Jupiter’s route (a coin still on another launchpad’s curve: that curve’s own buy), built into one transaction you sign; Corium’s 0.25% is a plain SOL transfer to the treasury inside it |
+| DUST, SPARK and weekly payouts | Corium’s server, from on-chain activity; each weekly pool is a share of Corium’s fees that week, paid from the treasury |
 
 ## How much is on chain
 

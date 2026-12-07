@@ -9,10 +9,12 @@ The friendly versions: [Bounties →](/earn/bounties) · [Requests →](/earn/re
 | | Bounty | Request |
 |---|---|---|
 | Condition | Its target coin graduates by the deadline | Some coin entered into it graduates by the deadline; the earliest wins |
-| Coins | Corium coins and pump.fun coins | Corium coins only |
+| Coins | Corium coins, and coins on another launchpad’s bonding curve | Corium coins only |
 | Paid to | The winning coin’s finishers | The winning coin’s creator (up to 80%) and its finishers |
-| Corium fee | None on Corium coins; **5% on pump.fun coins**, only if it pays out | None |
+| Corium fee | None on Corium coins; **5% on another launchpad’s coins**, only if it pays out | None |
 | The sponsor also gets | Nothing; it’s a pure reward | The winner’s stake, and half of Corium’s fees on the winner |
+
+Corium’s own [free bounties](/earn/bounties#free-bounties) are ordinary bounty pots, opened from its sponsor wallet.
 
 ## Current parameters
 
@@ -27,7 +29,7 @@ Set in the program’s pot rules (`PotConfig`) and copied into each pot when it 
 | Claim window | 30 days |
 | Creator’s share (requests) | 0% to 80% |
 | Entries (requests) | While the coin’s curve holds at most 10 SOL |
-| pump.fun bounty fee | 5% (500 bps) |
+| Bounty fee on another launchpad’s coins | 5% (500 bps) |
 
 ## Lifecycle
 
@@ -44,16 +46,16 @@ open ──fund──▶ open
 returning ──refund (each funder, pro rata)──▶ empty
 ```
 
-Every step except opening, funding, entering and claiming is **permissionless**: anyone can call it, and Corium’s crank does within seconds. Nobody decides who wins; graduation is read from the launchpad’s own account (a Corium coin’s `finish_curve_timestamp`, a pump.fun curve’s `complete` flag).
+Every step except opening, funding, entering and claiming is **permissionless**: anyone can call it, and Corium’s crank does within seconds. Nobody decides who wins; graduation is read from the launchpad’s own account (a Corium coin’s `finish_curve_timestamp`, or the `complete` flag of the other launchpad’s curve).
 
 ## Finishers: the stretch ledger
 
 A pot’s finishers are recorded **on chain**, as they buy, by the stretch ledger:
 
-1. A finishing buy is one transaction: `stretch_begin`, then the buy itself (a Meteora or pump.fun swap), then `stretch_end`.
+1. A finishing buy is one transaction: `stretch_begin`, then the buy itself (a Meteora swap, or the other launchpad’s own buy), then `stretch_end`.
 2. `stretch_begin` reads the curve’s reserves and the buyer’s token balance; `stretch_end` reads them again. The program never calls the swap; it measures what it did.
 3. The SOL that landed **past 90% of the curve** becomes the buyer’s **credit** on that coin, and the tokens bought there are **locked** in the coin’s stretch vault.
-4. When the curve completes, its credit total is frozen (`stretch_finish`; the buy that completes the curve records the time, so graduation times are exact even on pump.fun).
+4. When the curve completes, its credit total is frozen (`stretch_finish`; the buy that completes the curve records the time, so graduation times are exact even on another launchpad’s curve).
 
 **Holding** means leaving the tokens locked. `stretch_unlock` returns them at any time:
 
@@ -65,7 +67,7 @@ A pot’s finishers are recorded **on chain**, as they buy, by the stretch ledge
 
 After the hold, `claim_finisher` pays each finisher **credit ÷ total credit** of each pot on the coin, one claim per wallet per pot.
 
-Buys that skip the bracket (directly on pump.fun, or a plain swap) are not recorded and don’t count. corium.so brackets every buy on a coin that has a pot; so do finish links, Blinks and the Telegram bot.
+Buys that skip the bracket (made directly on the other launchpad, or a plain swap) are not recorded and don’t count. corium.so brackets every buy on a coin that has a pot; so do finish links, Blinks and the Telegram bot.
 
 ::: info The supernova bounty is separate
 A Corium coin’s own [supernova bounty](/rules/bounty) is funded by fees, counts every buy, has a 10-minute hold check and is paid against a published merkle root. Pots never touch it: each pot’s SOL sits in the pot’s own token account, never in the fee vault.
@@ -75,7 +77,7 @@ A Corium coin’s own [supernova bounty](/rules/bounty) is funded by fees, count
 
 `settle`, after the winner’s graduation plus the grace:
 
-1. **Fee:** `fee_bps` of the pot to the treasury (5% on pump.fun bounties, otherwise 0).
+1. **Fee:** `fee_bps` of the pot to the treasury (5% on bounties on another launchpad’s coins, otherwise 0).
 2. **Creator** (requests): `creator_bps` of the rest to the winning coin’s creator.
 3. **Finishers:** everything left, frozen as the finisher total, claimable once the hold ends and until the claim window closes.
 
@@ -97,7 +99,7 @@ Each funder reclaims with `refund`, pro rata to what they put in (their `Contrib
 
 `enter` is signed by the coin’s creator, for a Corium coin that hasn’t graduated and whose curve holds at most 10 SOL. It escrows a **stake** of the coin, at least the request’s `min_stake`, in the entry’s own token account. A coin can enter **one request, ever** (the `Entry` account is keyed by the coin’s pool).
 
-corium.so sets `min_stake` from the opener’s choice of **Small, Fair or Large**: the launch buy whose tokens are worth ¼, ½ or ¾ of the winning creator’s prize at the graduation price. Entering from the create page stakes that part of your launch buy in a second signature.
+corium.so sets `min_stake` from the opener’s choice of **Small, Fair or Large**: the launch buy whose tokens are worth ¼, ½ or ¾ of the winning creator’s reward at the graduation price. Entering from the create page stakes that part of your launch buy in a second signature.
 
 ### Rejecting
 
@@ -116,7 +118,7 @@ When a request is won, Corium pays its sponsor **50% of Corium’s fees on the w
 
 ### One sponsor
 
-corium.so lets only a request’s opener add to its prize, so the sponsor’s deal is never diluted. The program itself accepts `fund` from anyone; a request funded by several wallets splits the winner’s stake between them pro rata.
+corium.so lets only a request’s opener add to its reward, so the sponsor’s deal is never diluted. The program itself accepts `fund` from anyone; a request funded by several wallets splits the winner’s stake between them pro rata.
 
 ## Accounts and instructions
 

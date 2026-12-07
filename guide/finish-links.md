@@ -14,7 +14,7 @@ Get it with **Copy finish link** on a bounty card, or share the coin page. The p
 
 - **On a phone**, outside a wallet app, it offers to open itself in **Phantom** or **Solflare**, where you sign the buy.
 - **On a desktop** with a wallet extension, it works like any page on corium.so.
-- **For pump.fun coins** the buy is the [finishing buy](/earn/bounties#finish-one): pump.fun’s own buy, with the part past the 90% line recorded and locked until an hour after graduation.
+- **For a coin on another launchpad’s curve** the buy is the [finishing buy](/earn/bounties#finish-one): that launchpad’s own buy, at its price and fees, with the part past the 90% line recorded and locked until an hour after graduation.
 - **For a request**, `?coin=<entry>` on the end picks one of its entries.
 - **`?amount=0.5`** pre-fills the amount, and **`?r=yourcode`** adds your [referral](/earn/referrals).
 
@@ -25,7 +25,7 @@ Corium serves [Solana Actions](https://solana.com/docs/advanced/actions), so wal
 | Shared link | Unfurls as |
 |---|---|
 | `corium.so/f/<id>` | The finish card: a coin and its bounties, or a request’s leading entries |
-| `corium.so/coin/<mint>` | One coin, Corium or pump.fun |
+| `corium.so/coin/<mint>` | One coin, Corium’s or another launchpad’s |
 | `corium.so/request/<id>` | A request’s leading entries |
 
 The mapping is published at `corium.so/actions.json`.
@@ -34,7 +34,7 @@ A Blink builds the same transaction as the finish page; your wallet shows it in 
 
 ## Telegram
 
-In the [Corium bot](/guide/telegram), `/finish HDOG` (a ticker) or `/finish <pump.fun link>` answers with the coin’s curve, its bounties, and buttons that open its finish page in your wallet with the amount filled in.
+In the [Corium bot](/guide/telegram), `/finish HDOG` (a ticker), a mint, or a link to the coin on its launchpad answers with the coin’s curve, its bounties, and buttons that open its finish page in your wallet with the amount filled in.
 
 ::: tip Links never trade on their own
 A finish link, a Blink or a Telegram button only builds a transaction. Nothing happens until you approve it in your own wallet, and Corium never sees your keys.

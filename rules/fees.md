@@ -27,18 +27,18 @@ A 1 SOL buy after the launch window pays 0.01 SOL in fees: 0.002 SOL to Meteora,
 
 A graduated coin trades on its **Meteora DAMM v2** pool. Its liquidity is **permanently locked**, and it belongs **75% to the creator and 25% to Corium**: both earn its fees by those shares, and neither can ever withdraw it.
 
-The pool's fee **steps down as the coin grows**, so a coin that runs is never more expensive to trade on Corium than on pump.fun, at any market cap:
+The pool's fee **steps down as the coin grows**, so a coin that runs gets cheaper to trade:
 
-| Market cap | Corium pool fee | pump.fun (PumpSwap) |
-|---|---|---|
-| At graduation (about 425 SOL) | **1%** | 1.20% to 1.25% |
-| 4,420 SOL | 0.89% | 1.00% |
-| 10,000 SOL | 0.80% | 0.95% |
-| 25,000 SOL | 0.66% | 0.80% |
-| 50,000 SOL | 0.49% | 0.55% |
-| 100,000 SOL and up | **0.25%** | 0.30% |
+| Market cap | Pool fee |
+|---|---|
+| At graduation (about 425 SOL) | **1%** |
+| 4,420 SOL | 0.89% |
+| 10,000 SOL | 0.80% |
+| 25,000 SOL | 0.66% |
+| 50,000 SOL | 0.49% |
+| 100,000 SOL and up | **0.25%** |
 
-Market caps are in SOL, as pump.fun's tiers are. The fee moves in 75 small steps between graduation and 100,000 SOL (by how far the square root of the price has risen), and back up if the price falls.
+Market caps are in SOL. The fee moves in 75 small steps between graduation and 100,000 SOL (by how far the square root of the price has risen), and back up if the price falls.
 
 Every pool fee is taken in SOL and split the same way, whatever its size:
 
@@ -61,8 +61,8 @@ Graduation itself costs nothing: there is no migration fee.
 |---|---|
 | Any Solana token, tokenized stocks, big coins | **0.25%** of the trade, nothing else on top from Corium |
 | How it's taken | A plain SOL transfer to Corium’s treasury inside the same transaction, visible to anyone. On a buy it is part of what you spend; on a sale it comes out of the SOL you get back. |
-| Route | Jupiter’s best route (pump.fun coins on their curve go to pump.fun directly), with the venue’s own fees as quoted |
-| Priority fee | Set by the speed you pick (fast, turbo, ultra); it goes to the network, not Corium |
+| Route | Jupiter’s best route, or straight on its bonding curve for a coin still on one, with the venue’s own fees as quoted |
+| Priority fee | Set by the speed you pick: **Fast** up to 0.001 SOL, **Turbo** up to 0.004 SOL, **Ultra** up to 0.01 SOL. It goes to the network, not Corium. |
 
 [Corium Trade →](/guide/trading#corium-trade-any-solana-token)
 
@@ -79,12 +79,12 @@ Graduation itself costs nothing: there is no migration fee.
 | | Corium fee |
 |---|---|
 | Bounty on a Corium coin | **None** (the coin’s trading already pays Corium’s curve fee) |
-| Bounty on a pump.fun coin | **5%** of the bounty, **only if it pays out** |
+| Bounty on a coin from another launchpad | **5%** of the bounty, **only if it pays out** |
 | Request | **None** |
 | Any refund | **None** |
 | Opening a pot | No fee; about 0.007 SOL of Solana rent |
 
-A pump.fun finishing buy goes through pump.fun’s own program at pump.fun’s price and fees; Corium adds nothing to it. [The rules →](/rules/pots)
+A finishing buy on another launchpad’s coin goes through that launchpad’s own program, at its price and fees; Corium adds nothing to it. [The rules →](/rules/pots)
 
 ## Paid back to users
 
@@ -92,14 +92,16 @@ A pump.fun finishing buy goes through pump.fun’s own program at pump.fun’s p
 |---|---|
 | Weekly pools | The community pool, 10% of Corium’s fees each week (its curve fees, locked-pool fees and Corium Trade fees); the hunters’ pool, 25%; and weekly draws worth 30% of the hunters’ pool on top. [DUST & SPARK →](/rules/dust) |
 | Request sponsors | 50% of Corium’s fees on a request’s winning coin: curve fees from when the request opened until graduation, and locked-pool fees for 30 days after. [Requests →](/earn/requests) |
+| Partner deals | A share of Corium’s fees from the traders a partner brings: 25% for 3 months from the day each trader joins, on the standard offer. [Partner deals →](/earn/referrals#partner-deals) |
 
-Both are paid in SOL from the treasury.
+The pools and the sponsors’ share are paid in SOL from the treasury; partner deals in SOL every Monday.
 
 ## Other costs
 
 | | |
 |---|---|
-| Signing in, posting, chat, profiles | Free. Signing in is a message, not a transaction, and posting on the Feed is never paid. |
+| Signing in, posting, chat, profiles | Free. Signing in with a wallet is a message, not a transaction, and posting on the Feed is never paid. |
+| Buying SOL with a card | Stripe’s own fees, shown in its checkout. Corium adds nothing. |
 | Claiming a bounty | The Solana transaction fee, plus about 0.001 SOL of rent for your claim record |
 | Solana network fees | Every transaction pays Solana's own small fee, which goes to validators |
 
@@ -107,4 +109,4 @@ Corium never adds a fee on top of what's shown in the trade panel.
 
 ## Checking the numbers
 
-Every fee above is set in the Corium config on Meteora's bonding-curve program, one config for every coin, and in the Corium program's route for that config. Both are public accounts. [Program reference →](/rules/program)
+Every fee above for Corium's coins is set in Corium's config on Meteora's bonding-curve program (one for every coin launched since the stepped pool fee; the first one, for older coins, is kept as it was), and in the Corium program's route for each config. They are public accounts. [Program reference →](/rules/program)

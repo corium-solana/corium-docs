@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Updated September 27, 2026.** This page mirrors the privacy policy at [corium.so/#/privacy](https://corium.so/#/privacy), which is authoritative.
+**Updated October 10, 2026.** This page mirrors the privacy policy at [corium.so/privacy](https://corium.so/privacy), which is authoritative.
 
 This policy explains what information KOIA LLC ("KOIA", "we", "us") collects when you use Corium (corium.so), how we use it, who else handles it, and your choices. Corium is built to need very little: there are no accounts with emails or passwords, no cookies beyond sign-in, and no advertising or third-party trackers.
 
@@ -35,6 +35,10 @@ Clips are made in your browser, on your device. Nothing is uploaded unless you c
 ## What you post
 
 Chat messages, replies and likes, and the coins you launch (name, ticker, description, links and image), are public. Coin images, coin metadata and profile pictures are published to IPFS through Pinata. IPFS is a public, content-addressed network: once a file is published there, copies can persist and cannot be reliably deleted.
+
+## Reports
+
+If you report a message, a callout, a coin or a profile, we keep your wallet address, what you reported as it read at that moment, and the reason you gave, so that a moderator can act on it. Blocking someone in the app is kept only on your device.
 
 ## Sessions
 
@@ -74,7 +78,7 @@ Sign-in records are kept for as long as we may need to show which terms you agre
 
 ## Your rights
 
-You can see and change your profile in Corium at any time. You can ask us for a copy of the information we hold about your wallet, to correct it, or to delete your profile, chat messages, likes, follows, watchlist, callouts and Telegram link from our servers, by emailing us; to confirm the request is yours we may ask you to sign a message with the wallet. If you are in the EU, the UK or a similar jurisdiction, you also have the rights to object to or restrict processing and to data portability, and you can complain to your data protection authority. If you are a California resident, you have the rights to know, delete and correct personal information and not to be discriminated against for using them; we do not sell or share personal information as the CCPA defines those terms.
+You can see and change your profile in Corium at any time. You can ask us for a copy of the information we hold about your wallet, to correct it, or to delete your profile, chat messages, likes, follows, watchlist, callouts and Telegram link from our servers, by emailing us; to confirm the request is yours we may ask you to sign a message with the wallet. You can also delete all of that yourself, at once: on the web at [corium.so/delete-account](https://corium.so/delete-account), or in the Corium app for Android under Profile, Your account, Delete my account. If you are in the EU, the UK or a similar jurisdiction, you also have the rights to object to or restrict processing and to data portability, and you can complain to your data protection authority. If you are a California resident, you have the rights to know, delete and correct personal information and not to be discriminated against for using them; we do not sell or share personal information as the CCPA defines those terms.
 
 ## Children
 

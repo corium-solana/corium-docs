@@ -1,6 +1,6 @@
 # Terms of use
 
-**Version 2.** This page mirrors the terms you agree to when you sign in to the Corium launchpad. The in-app version at [corium.so/#/terms](https://corium.so/#/terms) is authoritative.
+**Version 2.** This page mirrors the terms you agree to when you sign in to Corium. The version at [corium.so/terms](https://corium.so/terms) is authoritative. Its risk paragraphs are also on their own page, [Risks · 18+](https://corium.so/risks).
 
 ::: info The short version
 - You are 18 or older and allowed to use a service like this where you live.
@@ -70,7 +70,7 @@ KOIA LLC, 1309 Coffeen Ave Ste 1200, Sheridan, Wyoming 82801, USA. Email: corium
 
 ## What you sign
 
-Signing in signs this statement with your wallet:
+Signing in with a wallet signs this statement:
 
 > Sign in to Corium. I confirm I am 18 or older and agree to the Corium Terms of Use v2.
 
@@ -78,4 +78,8 @@ The message also pins the exact text above by its SHA-256 hash:
 
 `95d7e49c118e8b2ac4498c79501582bb5825283763137ee29b75f5c1e5401488`
 
+Signing in with X or Discord, you tick a box with the same words before you go on, and Corium records your agreement with the same hash.
+
 If the terms change, the version changes, and you are asked to agree again the next time you sign in.
+
+Corium's charts are drawn with TradingView Lightweight Charts™, Copyright (c) 2025 TradingView, Inc., [tradingview.com](https://www.tradingview.com/), under the Apache License 2.0.
