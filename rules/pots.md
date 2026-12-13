@@ -62,7 +62,7 @@ A pot’s finishers are recorded **on chain**, as they buy, by the stretch ledge
 | When you unlock | Effect |
 |---|---|
 | Before graduation | Your credit leaves the total. No penalty. |
-| During the hold (1 hour after graduation) | You forfeit your share of every pot on that coin; it goes back to the funders. |
+| During the hold (1 hour after graduation) | You forfeit your share of every pot on that coin; it goes to the finishers who keep theirs locked. |
 | After the hold | Your tokens come back; your credit still claims. |
 
 After the hold, `claim_finisher` pays each finisher **credit ÷ total credit** of each pot on the coin, one claim per wallet per pot.
